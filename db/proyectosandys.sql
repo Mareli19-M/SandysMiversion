@@ -3,8 +3,8 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 11-10-2025 a las 07:50:06
--- Versión del servidor: 10.4.32-MariaDB
+-- Tiempo de generación: 11-11-2025 a las 21:01:30
+-- Versión del servidor: 11.5.2-MariaDB
 -- Versión de PHP: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
